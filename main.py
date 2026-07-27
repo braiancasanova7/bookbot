@@ -13,7 +13,7 @@ def main():
 
     print_report(sys.argv[1], num_words, chars_order)
 
-def print_report(book_path: str, num_words: int, sorted_list: list):
+def print_report(book_path: str, num_words: int, sorted_list: list) -> str:
     print("============ BOOKBOT ============")
     print(f"Analyzing book found at {book_path}")
     print("----------- Word Count ----------")
